@@ -10,4 +10,7 @@ Summary of all slides in [FRONTEND](https://github.com/pxlit-projects/3tiwfullst
 # TODOS
 Summary of all labs and exercises in [TODO](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Todo)
 
+# Exam
+Summary of all possible exam questions in [EXAM](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Exam)
+
 
