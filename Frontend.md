@@ -53,4 +53,4 @@
 - Two-way binding
     - Input `[(ngModel)]="variable_name"`
     - Functies `(click)=‘fname()’`
-    - [disabled]=“isDisabled”
+    - Properties in tag `[disabled]=“isDisabled”`
