@@ -45,3 +45,12 @@
 - Interpolation
 - Event handling
 
+# Chapter 4: Data & Eventbinding
+- Databinding
+- One-way binding
+    - Interpolatie `{{ variable_name }}`
+    - Referrentievariabelen `#varname`
+- Two-way binding
+    - Input `[(ngModel)]="variable_name"`
+    - Functies `(click)=‘fname()’`
+    - [disabled]=“isDisabled”
