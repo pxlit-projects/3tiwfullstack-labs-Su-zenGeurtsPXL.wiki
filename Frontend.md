@@ -4,7 +4,7 @@
 - [x] Demo: First Angular App
 - [x] Lab 1: Introduction
 
-### CH1_Inleiding Angular (28 slides)
+### CH1_Inleiding Angular
 - Inleiding web applicaties
 - Wat is Angular
 - Wat is Typescript
@@ -22,7 +22,25 @@
         - Server side rendering: No
     - `ng serve -o`
 
-# Chapter 2: TypeScript
+# Chapter 2
+> TypeScript
+### TODO
+- [ ] Demo: First Angular App
+- [ ] Lab 2: Typescript
+
+### CH2_Typescript
+- Introductie TypeScript
+- TypeScript Syntax
+- Definitie van variabelen
+- Definitie van arrays
+- Classes en Objecten
+- Interfaces
+- Functies & methodes
+- Werken met modules
+- Var, let & const
+- Arrow functies
+- Template strings
+- Strict mode
 
 # Chapter 3: Components
 
