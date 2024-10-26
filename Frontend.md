@@ -70,3 +70,24 @@
     - Component → selector tag `<app-login></app-login>`
     - Attribute directives → element `ngStyle` `ngClass`
     - Structural directives → DOM `ngIf` `ngFor` `ngSwitch`
+
+# Chapter 5: Forms
+- Types of forms in Angular
+    - Databinding and forms
+    - Template driven forms
+    - Reactive forms
+- Template driven forms
+    - Form
+    - Validation
+        - minLength
+        - maxLength
+        - required
+        - pattern
+    - Show messages with(out) errors
+    - Input types
+- Demo: Template driven forms
+- Reactive forms
+    - `FormGroup`, `Validators`, `FormControl`
+- Demo: Reactive forms
+
+[dia 27]
