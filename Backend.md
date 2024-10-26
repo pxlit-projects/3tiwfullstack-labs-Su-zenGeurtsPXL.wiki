@@ -1,25 +1,21 @@
-# Chapter 1
-> Introduction technologies and Spring Cloud architecture
-- [ ] Lab 1: Set up Springboot services
-- [ ] Slide 1-12: Introduction
+# Chapter 1: Introduction 
+> Technologies and Spring Cloud Architecture
 
-
-# Chapter 2
+# Chapter 2: Micro services
 > Setup your first micro services
 
-
-# Chapter 3
+# Chapter 3: Testing
 > Testing with Testcontainers.org
 
-# Chapter 4
+# Chapter 4: Open Feign 
 > Discovery Service and Open Feign
 
 
-# Chapter 5
+# Chapter 5: API Gateway
 > Centralized config & API Gateway
 
-# Chapter 6
+# Chapter 6: AMQP
 > Messaging AMQP
 
-# Chapter 7
+# Chapter 7: Docker
 > Dockerize your application
