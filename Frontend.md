@@ -1,4 +1,4 @@
-# CH1_Inleiding_Angular
+# Chapter 1: Introduction
 - Inleiding web applicaties
 - Wat is Angular
 - Wat is Typescript
@@ -16,7 +16,7 @@
         - Server side rendering: No
     - `ng serve -o`
 
-# CH2_Typescript
+# Chapter 2: Typescript
 - Introductie TypeScript
 - TypeScript Syntax
 - Definitie van variabelen
@@ -30,7 +30,7 @@
 - Template strings
 - Strict mode
 
-# CH3_Components
+# Chapter 3: Components
 - Wat is een component
 - Opbouw van een component
 - Annotatie component
