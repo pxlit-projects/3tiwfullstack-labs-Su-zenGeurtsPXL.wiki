@@ -4,16 +4,28 @@
 - [ ] Lab 1: Set up Springboot services
 
 ### Chapter 2: Micro services
+- [ ] Slides - ()
+- [ ] Lab : 
 
 ### Chapter 3: Testing
+- [ ] Slides - ()
+- [ ] Lab : 
 
 ### Chapter 4: Open Feign
+- [ ] Slides - ()
+- [ ] Lab : 
 
 ### Chapter 5: API Gateway
+- [ ] Slides - ()
+- [ ] Lab : 
 
 ### Chapter 6: AMQP
+- [ ] Slides - ()
+- [ ] Lab : 
 
 ### Chapter 7: Docker
+- [ ] Slides - ()
+- [ ] Lab : 
 
 # Frontend
 ### Course introduction 
@@ -49,11 +61,31 @@
 - [ ] Chapter 4 - Exercise 4: 
 
 ### Chapter 5: Forms
+- [ ] Slides ()
+- [ ] Demo???
+- [ ] Lab 
+- [ ] Chapter - Exercise:
 
 ### Chapter 6: Services & DI
+- [ ] Slides ()
+- [ ] Demo???
+- [ ] Lab 
+- [ ] Chapter - Exercise:
 
 ### Chapter 7: HTTP requests
+- [ ] Slides ()
+- [ ] Demo???
+- [ ] Lab 
+- [ ] Chapter - Exercise:
 
 ### Chapter 8: Routing
+- [ ] Slides ()
+- [ ] Demo???
+- [ ] Lab 
+- [ ] Chapter - Exercise:
 
 ### Chapter 9: Env and deployments
+- [ ] Slides ()
+- [ ] Demo???
+- [ ] Lab 
+- [ ] Chapter - Exercise:
