@@ -1,6 +1,6 @@
 # Essentie
 
-- Fullstack 3-tier web applicaties met microservices → eventbus
+- Fullstack 3-tier web applicaties met microservices &rarr; eventbus
 - Backend: Java spring Cloud
 - Database: mysql
 - Frontend: Angular 18 (Javascript framework)
@@ -31,4 +31,4 @@
 
 # Communicatie
 
-Mail → Onderwerp: [Fullstack]
+- Mail &rarr; `Onderwerp: [Fullstack] ...`
