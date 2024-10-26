@@ -51,14 +51,15 @@
 - [ ] [EXTRA] Angular Tutorial: First App
 
 ### Chapter 4: Databinding, events & directives
-- [ ] Slides (46)
-- [ ] Demo: Data binding
-- [ ] Demo: Event handling
-- [ ] Lab 4: 
-- [ ] Chapter 4 - Exercise 1: 
-- [ ] Chapter 4 - Exercise 2: 
-- [ ] Chapter 4 - Exercise 3: 
-- [ ] Chapter 4 - Exercise 4: 
+- [x]  Slides (46)
+- [x]  Demo: Data binding
+- [x]  Demo: Event handling
+- [x]  Demo: Directives
+- [x]  Lab 4: Databinding, events & directives
+- [ ]  Chapter 4 - Exercise 1: Input field with two-way binding
+- [ ]  Chapter 4 - Exercise 2: Calculator
+- [ ]  Chapter 4 - Exercise 3: Pokédex
+- [ ]  Chapter 4 - Exercise 4: Table and styling with directives
 
 ### Chapter 5: Forms
 - [ ] Slides ()
