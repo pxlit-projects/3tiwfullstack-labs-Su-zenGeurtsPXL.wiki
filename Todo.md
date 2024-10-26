@@ -3,6 +3,18 @@
 - [ ] Slides 1-12 (12)
 - [ ] Lab 1: Set up Springboot services
 
+### Chapter 2: Micro services
+
+### Chapter 3: Testing
+
+### Chapter 4: Open Feign
+
+### Chapter 5: API Gateway
+
+### Chapter 6: AMQP
+
+### Chapter 7: Docker
+
 # Frontend
 ### Course introduction 
 - [x] Slides (9)
