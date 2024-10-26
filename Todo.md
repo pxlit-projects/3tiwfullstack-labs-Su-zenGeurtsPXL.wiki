@@ -39,6 +39,14 @@
 - [ ] [EXTRA] Angular Tutorial: First App
 
 ### Chapter 4: Data and eventbinding
+- [ ] Slides (46)
+- [ ] Demo: One-way and two-way binding
+- [ ] Demo??? 
+- [ ] Lab 4: 
+- [ ] Chapter 4 - Exercise 1: 
+- [ ] Chapter 4 - Exercise 2: 
+- [ ] Chapter 4 - Exercise 3: 
+- [ ] Chapter 4 - Exercise 4: 
 
 ### Chapter 5: Forms
 
