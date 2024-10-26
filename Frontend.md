@@ -5,16 +5,16 @@
 
 # Chapter 2: TypeScript
 
-# Chapter 3: Working with Components
+# Chapter 3: Components
 
 # Chapter 4: Data & Eventbinding
 
 # Chapter 5: Forms
 
-# Chapter 6:Services & Dependency injection
+# Chapter 6:Services & DI
 
 # Chapter 7: HTTP requests
 
 # Chapter 8: Routing
 
-# Chapter 9: Environments and deployments
+# Chapter 9: Env and deployments
