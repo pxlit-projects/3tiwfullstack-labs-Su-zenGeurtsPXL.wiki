@@ -1,4 +1,5 @@
-# Chapter 1: Introduction technologies and Spring Cloud architecture
+# Chapter 1
+> Introduction technologies and Spring Cloud architecture
 - [ ] Lab 1: Set up Springboot services
 - [ ] Slide 1-12: Introduction
 
