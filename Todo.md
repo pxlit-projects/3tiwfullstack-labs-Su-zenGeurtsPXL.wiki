@@ -1,6 +1,6 @@
 # Backend
 ### Chapter 1: Introduction
-- [ ] Slides (1-12)
+- [ ] Slides 1-12 (12)
 - [ ] Lab 1: Set up Springboot services
 
 # Frontend
