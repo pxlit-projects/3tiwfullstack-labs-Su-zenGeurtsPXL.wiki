@@ -45,7 +45,7 @@
 - Interpolation
 - Event handling
 
-# Chapter 4: Databinding, eventbinding & directives
+# Chapter 4: Databinding, events & directives
 - Databinding
 - One-way binding
     - Interpolatie `{{ variable_name }}`
