@@ -4,16 +4,22 @@
 - [ ] Slide 1-12: Introduction
 
 
-# Chapter 2: Setup your first micro services
+# Chapter 2
+> Setup your first micro services
 
 
-# Chapter 3: Testing with Testcontainers.org
+# Chapter 3
+> Testing with Testcontainers.org
 
-# Chapter 4: Discovery Service and Open Feign
+# Chapter 4
+> Discovery Service and Open Feign
 
 
-# Chapter 5: Centralized config & API Gateway
+# Chapter 5
+> Centralized config & API Gateway
 
-# Chapter 6: Messaging AMQP
+# Chapter 6
+> Messaging AMQP
 
-# Chapter 7: Dockerize your application
+# Chapter 7
+> Dockerize your application
