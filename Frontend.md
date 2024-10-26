@@ -7,7 +7,7 @@
 
 # Chapter 3: Components
 
-# Chapter 4: Data & Eventbinding
+# Chapter 4: Data and eventbinding
 
 # Chapter 5: Forms
 
