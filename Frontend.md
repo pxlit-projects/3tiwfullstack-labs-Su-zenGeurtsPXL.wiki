@@ -47,10 +47,26 @@
 
 # Chapter 4: Databinding, events & directives
 - Databinding
+    - Description
 - One-way binding
-    - Interpolatie `{{ variable_name }}`
-    - Referrentievariabelen `#varname`
+    - Interpolatie `{{ variable_name }}` → Pipe possible in interpolation
+    - Referrentievariabelen `#varname`
 - Two-way binding
-    - Input `[(ngModel)]="variable_name"`
-    - Functies `(click)=‘fname()’`
-    - Properties in tag `[disabled]=“isDisabled”`
+    - Input `[(ngModel)]="variable_name"`
+    - Functies `(click)=‘fname()’`
+    - Properties in tag `[disabled]=“isDisabled”`
+- Demo: Data-binding
+    - One-way
+        - Data
+        - Output
+    - Two-way
+        - Input
+        - Event
+- Event-handling + Demo
+- Nested components + Demo
+    - Parent to child
+    - Child to parent
+- Attribute directives - property bindings
+    - Component → selector tag `<app-login></app-login>`
+    - Attribute directives → element `ngStyle` `ngClass`
+    - Structural directives → DOM `ngIf` `ngFor` `ngSwitch`
