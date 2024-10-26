@@ -50,7 +50,7 @@
 - [x] Chapter3 - Exercise3: Navbar and list with items
 - [ ] [EXTRA] Angular Tutorial: First App
 
-### Chapter 4: Databinding, eventbinding & directives
+### Chapter 4: Databinding, events & directives
 - [ ] Slides (46)
 - [ ] Demo: Data binding
 - [ ] Demo: Event handling
@@ -84,7 +84,7 @@
 - [ ] Lab 
 - [ ] Chapter - Exercise:
 
-### Chapter 9: Env and deployments
+### Chapter 9: Env & deployments
 - [ ] Slides ()
 - [ ] Demo???
 - [ ] Lab 
