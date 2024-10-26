@@ -8,6 +8,6 @@ Summary of all slides in [BACKEND](https://github.com/pxlit-projects/3tiwfullsta
 Summary of all slides in [FRONTEND](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Frontend)
 
 # TODOS
-Summary of all slides exercises in [TODO](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Todo)
+Summary of all labs and exercises in [TODO](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Todo)
 
 
