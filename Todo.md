@@ -50,7 +50,7 @@
 - [x] Chapter3 - Exercise3: Navbar and list with items
 - [ ] [EXTRA] Angular Tutorial: First App
 
-### Chapter 4: Databinding, events & directives
+### Chapter 4: Binding & directives
 - [x]  Slides (46)
 - [x]  Demo: Data binding
 - [x]  Demo: Event handling
@@ -74,7 +74,7 @@
 ### Chapter 6: Services & DI
 - [x]  Slides (12)
 - [x]  Lab 6 - Services & DI
-- [ ]  Chapter 6 - Exercise 1: Switch to Pokemon Service (Continue from Chapter4 - Exercise3)
+- [ ]  Chapter 6 - Exercise 1: Switch to Pokemon Service (Continue from Chapter 4 - Exercise 3)
 - [ ]  Chapter 6 - Exercise 2: Reusable logging service
 - [ ]  Chapter 6 - Exercise 3: Login with Authentication Service
 
@@ -87,10 +87,11 @@
 - [ ]  Chapter 7 - Exercise 2: Books with add, delete, update and search function
 
 ### Chapter 8: Routing
-- [ ] Slides ()
-- [ ] Demo???
-- [ ] Lab 
-- [ ] Chapter - Exercise:
+- [x]  Slides (19)
+- [ ]  Demo: Routing
+- [x]  Lab 8: Routing
+- [ ]  Chapter 8 - Exercise 1: App with navigation bar, no refreshing and 404 page
+- [ ]  Chapter 8 - Exercise 2: App with list page and list item page(Continue from Chapter 8 - Exercise 3)
 
 ### Chapter 9: Env & deployments
 - [ ] Slides ()
