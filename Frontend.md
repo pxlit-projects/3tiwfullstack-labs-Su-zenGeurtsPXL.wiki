@@ -36,16 +36,16 @@
 - Annotatie component
 - Components maken
 - Lyfecycle hooks
-    - `ngOnInit`
-    - `ngOnChanges`
-    - `ngOnDestroy`
-    - `ngAfterViewInit`
+    - `ngOnInit()`
+    - `ngOnChanges()`
+    - `ngOnDestroy()`
+    - `ngAfterViewInit()`
 - Demo: Login-component
-- `ngModel`
+- `ngModel()`
 - Interpolation
 - Event handling
 
-# Chapter 4: Databinding, events & directives
+# Chapter 4: Binding & directives
 - Databinding
     - Description
 - One-way binding
@@ -138,7 +138,7 @@
         - GET method → returns Observable with array of object
     - Implementation in component
         - Service → DI
-        - Subscription to Observable → `ngOnInit`
+        - Subscription to Observable → `ngOnInit()`
 - Data with external API
     - Service with HTTP requests
         - `HttpClient` → DI
@@ -146,8 +146,8 @@
         - GET request → automatic parsed from JSON to javascript objects/arrays
         - Implementation in component
             - Service → DI
-            - Subscription to Observable → `ngOnInit`
-    - Unsubscribe → `ngOnDestroy`
+            - Subscription to Observable → `ngOnInit()`
+    - Unsubscribe → `ngOnDestroy()`
     - Mapping possible with personal map method
     - GET with headers
     - POST, DELETE, PUT, PATCH
