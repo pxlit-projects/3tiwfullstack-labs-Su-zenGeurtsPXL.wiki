@@ -92,7 +92,7 @@
 
 [dia 27]
 
-# Chapter
+# Chapter 6: Services & DI
 - Service in Angular
     - `@Injectable`
     - Provider → interface
