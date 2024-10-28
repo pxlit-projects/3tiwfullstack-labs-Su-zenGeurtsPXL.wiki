@@ -62,10 +62,14 @@
 - [ ]  Chapter 4 - Exercise 4: Table and styling with directives
 
 ### Chapter 5: Forms
-- [ ] Slides ()
-- [ ] Demo???
-- [ ] Lab 
-- [ ] Chapter - Exercise:
+- [x]  Slides (39) → dia 27
+- [x]  Demo: Template driven form
+- [ ]  Demo: Reactive form
+- [x]  Lab 5: Forms
+- [ ]  Chapter - Exercise1: User registration
+- [ ]  Chapter - Exercise2: Contact form
+- [ ]  Chapter - Exercise3: Dynamic form with skills
+- [ ]  [BONUS] Chapter - Exercise4: Product registration with nested components
 
 ### Chapter 6: Services & DI
 - [ ] Slides ()
