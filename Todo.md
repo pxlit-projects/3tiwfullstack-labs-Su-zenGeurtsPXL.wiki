@@ -94,7 +94,11 @@
 - [ ]  Chapter 8 - Exercise 2: App with list page and list item page(Continue from Chapter 8 - Exercise 3)
 
 ### Chapter 9: Env & deployments
-- [ ] Slides ()
-- [ ] Demo???
-- [ ] Lab 
-- [ ] Chapter - Exercise:
+- [x]  Slides (22)
+- [x]  Lab 9: Deployment
+
+### Chapter 10: Unit testing
+> Nog geen lesmateriaal
+
+### Chapter 11: Angular Material
+> Nog geen lesmateriaal
