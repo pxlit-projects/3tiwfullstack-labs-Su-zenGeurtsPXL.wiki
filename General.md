@@ -1,34 +1,20 @@
-# Essentie
-
-- Fullstack 3-tier web applicaties met microservices &rarr; eventbus
+# Essence
+- Fullstack 3-tier web application with microservices &rarr; eventbus
 - Backend: Java spring Cloud
 - Database: mysql
 - Frontend: Angular 18 (Javascript framework)
 - UI frameworks: Angular Material
 
-# Lectoren
-
+# Teachers
 - Dries Swinnen (Frontend)
 - Tom Schuyten (Backend)
 
 # OLOD
-
-- 6 studiepunten
-- 56 uren practicum (7 weken les, 7 weken project)
-    - 2u per week backend (Tom)
-    - 2u per week frontend (Dries)
-- 112 uren zelfstudie
-
-# Cursusmateriaal
-
-- [Blackboard](http://blackboard.pxl.be/)
-    - Slides
-    - Pluralsight (aanvulling)
-    - Labs
-- Github classroom
-    - Oefeningen
-    - Labs
+- 6 SP
+- 56 hours practicum (7 weeks school, 7 weeks project)
+    - 2h/week backend (Tom)
+    - 2h/week frontend (Dries)
+- 112 hours self study
 
 # Communicatie
-
-- Mail &rarr; `Onderwerp: [Fullstack] ...`
+- Mail &rarr; `Subject: [Fullstack] ...`
