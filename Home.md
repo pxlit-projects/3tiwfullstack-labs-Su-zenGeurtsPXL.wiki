@@ -1,5 +1,5 @@
-# Course
-General information about the Full Stack Java course in [COURSE](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Course)
+# General
+General information about the Full Stack Java course in [GENERAL](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/General)
 
 # Backend
 Summary of all slides in [BACKEND](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Backend)
@@ -7,8 +7,8 @@ Summary of all slides in [BACKEND](https://github.com/pxlit-projects/3tiwfullsta
 # Frontend
 Summary of all slides in [FRONTEND](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Frontend)
 
-# TODOS
-Summary of all labs and exercises in [TODO](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Todo)
+# Course 
+Summary of all labs and exercises in [COURSE](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Course)
 
 # Exam
 Summary of all possible exam questions in [EXAM](https://github.com/pxlit-projects/3tiwfullstack-labs-Su-zenGeurtsPXL/wiki/Exam)
