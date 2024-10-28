@@ -78,11 +78,13 @@
 - [ ]  Chapter 6 - Exercise 2: Reusable logging service
 - [ ]  Chapter 6 - Exercise 3: Login with Authentication Service
 
-### Chapter 7: HTTP requests
-- [ ] Slides ()
-- [ ] Demo???
-- [ ] Lab 
-- [ ] Chapter - Exercise:
+### Chapter 7: HTTP
+- [x]  Slides (50)
+- [ ]  Demo: Local JSON
+- [ ]  Demo: External API
+- [x]  Lab 7: HTTP
+- [ ]  Chapter 7 - Exercise 1: Heroes with search funtion
+- [ ]  Chapter 7 - Exercise 2: Books with add, delete, update and search function
 
 ### Chapter 8: Routing
 - [ ] Slides ()
