@@ -72,10 +72,11 @@
 - [ ]  [BONUS] Chapter - Exercise4: Product registration with nested components
 
 ### Chapter 6: Services & DI
-- [ ] Slides ()
-- [ ] Demo???
-- [ ] Lab 
-- [ ] Chapter - Exercise:
+- [x]  Slides (12)
+- [x]  Lab 6 - Services & DI
+- [ ]  Chapter 6 - Exercise 1: Switch to Pokemon Service (Continue from Chapter4 - Exercise3)
+- [ ]  Chapter 6 - Exercise 2: Reusable logging service
+- [ ]  Chapter 6 - Exercise 3: Login with Authentication Service
 
 ### Chapter 7: HTTP requests
 - [ ] Slides ()
