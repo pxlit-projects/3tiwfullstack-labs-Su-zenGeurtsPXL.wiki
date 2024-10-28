@@ -192,3 +192,38 @@
 - Routeguards
     - `canActivate`
     - `canDeactivate`
+
+# Chapter 9: Deployment
+- Development workflow
+- Environments
+- Configuration
+- ng deploy
+- npm run build
+- ng build
+- Manual deploys
+- Web server configuration
+- Docker file
+    - Basics
+    - Multistage builds
+- Docker compose
+- Build once, deploy anywhere
+- CORS
+
+### Run and build Docker
+```bash
+ng build --configuration=production
+docker build -t customer-app .
+docker run -d -p 80:80 customer-app
+```
+
+### Rebuild Docker
+```bash
+docker run -d -p 80:80 --rm --name <container-id> angular-app
+```
+
+# Chapter 10: Unit testing
+> Nog geen lesmateriaal
+
+
+# Chapter 11: Angular Material
+> Nog geen lesmateriaal
