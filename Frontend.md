@@ -116,3 +116,46 @@
     - Only injectable if services is known
     - Injectors → hierarchy
 - [EXTRA: Documentation about Dependency Injection](https://angular.dev/guide/di/dependency-injection#providing-a-dependency)
+
+# Chapter 7: HTTP
+- HTTP Client
+    - What?
+    - How?
+    - RxJS
+        - Datastreams
+        - Observable
+        - Operators → pipe
+        - `tap` operator
+        - `map` operator
+        - `catchErrors` operator
+- Data with local JSON file
+    - Class for objects
+    - Local JSON file with objects (data)
+    - Service with HTTP requests
+        - `HttpClientModule` → `app.module.ts`
+        - `HttpClientModule` → DI
+        - Link to JSON file
+        - GET method → returns Observable with array of object
+    - Implementation in component
+        - Service → DI
+        - Subscription to Observable → `ngOnInit`
+- Data with external API
+    - Service with HTTP requests
+        - `HttpClient` → DI
+        - `provideHttpClient` → `app.config.ts`
+        - GET request → automatic parsed from JSON to javascript objects/arrays
+        - Implementation in component
+            - Service → DI
+            - Subscription to Observable → `ngOnInit`
+    - Unsubscribe → `ngOnDestroy`
+    - Mapping possible with personal map method
+    - GET with headers
+    - POST, DELETE, PUT, PATCH
+    - Functions
+        - Async Pipe → automatic subscription to Observable
+        - Pipe `|`→ manipulate data → personal pipes possible
+        - Filter
+            - Big data sets → in Backend
+            - Small data sets or restricted data → in Frontend (DONT use pipes but methods from service/component)
+            - RxJS, Signals
+- [EXTRA: Dia with links to interesting APIs](https://docs.google.com/presentation/d/1mCFesigLlvEYW_R-fF7exUq9UgqiwLw3XKhUznPrepY/edit#slide=id.p46)
