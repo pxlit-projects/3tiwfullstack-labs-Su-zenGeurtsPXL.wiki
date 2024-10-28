@@ -1,4 +1,6 @@
 # Backend
+[Labs videos](https://hogeschoolpxl.sharepoint.com/sites/FullStackJava2324/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FFullStackJava2324%2FGedeelde%20documenten%2FGeneral&viewid=53c38683%2D151c%2D4534%2D9e56%2D102da955fa29)
+
 ### Chapter 1: Introduction
 - [ ] Slides 1-12 (12)
 - [ ] Lab 1: Set up Springboot services
