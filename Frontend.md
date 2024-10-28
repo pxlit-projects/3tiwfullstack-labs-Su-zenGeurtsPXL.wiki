@@ -159,3 +159,36 @@
             - Small data sets or restricted data → in Frontend (DONT use pipes but methods from service/component)
             - RxJS, Signals
 - [EXTRA: Dia with links to interesting APIs](https://docs.google.com/presentation/d/1mCFesigLlvEYW_R-fF7exUq9UgqiwLw3XKhUznPrepY/edit#slide=id.p46)
+
+# Chapter 8: Routing
+- Navigation
+    - Click → Link
+    - Code → Component, serviceprovider, …
+- Router
+    - Base `<base href="...">`
+    - Variable in `app.routes.ts`
+- Router order
+    - Chronically
+    - `redirectTo` property
+    - 404 page LAST
+- `provideRouter(routes)` in app.config.ts
+- In view →  `[routerlink]`
+- In component
+    - Import `Router`
+    - Dependency injection
+    - Call in method
+- Router outlet
+    - Render components
+    - `app.component.html`
+- Passing data with router
+    - Navigating with parameter
+        - View: `[routerLink]`
+        - Controller: `router.navigate()`
+    - Catching
+        - Component: `activatedRoute`
+            - Synchroon
+            - Asynchroon
+    - Multiple
+- Routeguards
+    - `canActivate`
+    - `canDeactivate`
