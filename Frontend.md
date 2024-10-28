@@ -91,3 +91,28 @@
 - Demo: Reactive forms
 
 [dia 27]
+
+# Chapter
+- Service in Angular
+    - `@Injectable`
+    - Provider → interface
+- Dependency Injection
+    - Providers
+        - Global level
+            - Within service
+            - Shared in the application
+            - `providedIn: 'root'`
+        - App.config level
+            - App.config.ts
+            - Shared across all components
+            - `providers: [{ provide: HeroService }]`
+        - Component level
+            - X.component.ts
+            - One instance for that component
+            - `providers: [PetService]`
+    - `@Inject()`
+    - Service global or local
+- Access
+    - Only injectable if services is known
+    - Injectors → hierarchy
+- [EXTRA: Documentation about Dependency Injection](https://angular.dev/guide/di/dependency-injection#providing-a-dependency)
