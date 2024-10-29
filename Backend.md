@@ -16,7 +16,7 @@ docker run --name employeeservice_db -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -e MYSQL_
 Set up root project for modules (microservice) &rarr; No source folder in root project
 
 # Chapter 2: Unit Testing
-> Testing with Testcontainers.org
+> No content yet
 
 # Chapter 3: Discovery
 > No content yet
