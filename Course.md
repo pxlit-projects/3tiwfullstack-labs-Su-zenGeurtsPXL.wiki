@@ -1,14 +1,15 @@
 # Backend
+
 ### Chapter 1: Spring Cloud
 
 - [x]  Slides 1-16 (16)
 - [x]  Lab 1: Set up Springboot services (34m55s)
-- [ ]  Lab 1b: DTO (10m37s)
-- [ ]  Project objectives
-    - [ ]  Spring Boot Employee Service
-    - [ ]  Spring Boot DepartmentService
-    - [ ]  Spring Boot Organization Service
-    - [ ]  Spring Boot Notification Service
+- [x]  Lab 1b: DTO (10m37s)
+- [x]  Project objectives
+    - [x]  Spring Boot Employee Service
+    - [x]  Spring Boot DepartmentService
+    - [x]  Spring Boot Organization Service
+    - [x]  Spring Boot Notification Service
 
 ### Chapter 2: Unit testing
 
