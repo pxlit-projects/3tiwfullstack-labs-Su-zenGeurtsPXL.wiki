@@ -18,7 +18,7 @@ Set up root project for modules (microservice) &rarr; No source folder in root p
 # Chapter 2: Unit Testing
 > No content yet
 
-# Chapter 3: Discovery
+# Chapter 3: Discovery Service
 > No content yet
 
 # Chapter 4: Open Feign
