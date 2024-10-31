@@ -13,8 +13,6 @@
 
 ### Chapter 2: Unit testing
 
-### Chapter 2: Unit testing
-
 - [x]  Slides 17-20 (4)
 - [x]  Lab 2: Writing tests (17m52s)
 - [x]  Project objectives
