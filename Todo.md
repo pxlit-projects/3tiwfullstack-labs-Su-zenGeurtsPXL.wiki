@@ -21,7 +21,7 @@
     - [x]  Organization Controller
     - [x]  Notification Controller
 
-### Chapter 3: Discovery
+### Chapter 3: Discovery Service
 
 - [x]  Slides 21-29 (9)
 - [x]  Lab 3: Discovery Service (23m03s)
