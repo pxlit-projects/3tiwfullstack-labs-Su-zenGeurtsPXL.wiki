@@ -23,10 +23,14 @@
 
 ### Chapter 3: Discovery
 
-- [ ]  Slides 21-30 (10)
-- [ ]  Lab 3: Discovery Service (23m03s)
-- [ ]  Lab 4: Registration at Discovery Service [NO VIDEO]
-- [ ]  Project objectives
+- [x]  Slides 21-29 (9)
+- [x]  Lab 3: Discovery Service (23m03s)
+- [x]  Lab 4: Registration at Discovery Service [NO VIDEO]
+- [x]  Project objectives
+    - [x]  Employee Service
+    - [x]  Department Service
+    - [x]  Organization Service
+    - [x]  Notification Service
 
 ### Chapter 4: Open Feign
 
