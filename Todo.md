@@ -6,16 +6,22 @@
 - [x]  Lab 1: Set up Springboot services (34m55s)
 - [x]  Lab 1b: DTO (10m37s)
 - [x]  Project objectives
-    - [x]  Spring Boot Employee Service
-    - [x]  Spring Boot DepartmentService
-    - [x]  Spring Boot Organization Service
-    - [x]  Spring Boot Notification Service
+    - [x]  Employee Service
+    - [x]  DepartmentService
+    - [x]  Organization Service
+    - [x]  Notification Service
 
 ### Chapter 2: Unit testing
 
-- [ ]  Slides 17-20 (4)
-- [ ]  Lab 2: Writing tests (17m52s)
-- [ ]  Project objectives
+### Chapter 2: Unit testing
+
+- [x]  Slides 17-20 (4)
+- [x]  Lab 2: Writing tests (17m52s)
+- [x]  Project objectives
+    - [x]  Employee Controller
+    - [x]  Department Controller
+    - [x]  Organization Controller
+    - [x]  Notification Controller
 
 ### Chapter 3: Discovery
 
