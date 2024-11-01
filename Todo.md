@@ -42,6 +42,15 @@
     - [x]  Update tests
     - [x]  Clean up properties in responses
 
+### **Chapter 5: Config Service**
+
+- [x]  Slides 37-45 (9)
+- [x]  Lab 6: Config Service (13m06s)
+- [x]  Lab 7: Service Discovery Config
+- [x]  Project objectives
+    - [x]  Set up Config Service
+    - [x]  Set up for Services
+
 ### **Chapter 6: Gateway Service**
 
 - [ ]  Slides 46-52 (11)
