@@ -34,9 +34,16 @@
 
 ### Chapter 4: Open Feign
 
-- [ ]  Slides 31-36 (6)
-- [ ]  Lab 5: Open Feign (13m17s)
-- [ ]  Project objectives
+### Chapter 4: Open Feign
+
+- [x]  Slides 30-36 (7)
+- [x]  Lab 5: Open Feign (13m17s)
+- [x]  Project objectives
+    - [x]  Set up OpenFeign in all services
+    - [x]  Add client(s) in all services
+    - [x]  Updat Service methods to use clients
+    - [x]  Adjust tests
+    - [x]  Clean up properties in responses
 
 ### Chapter 5: Config Service
 
