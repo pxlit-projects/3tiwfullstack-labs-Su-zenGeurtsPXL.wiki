@@ -1,25 +1,26 @@
 # Backend
-
 ### Chapter 1: Spring Cloud
 
 - [x]  Slides 1-16 (16)
-- [x]  Lab 1: Set up Springboot services (34m55s)
+- [x]  Lab 1: Set up Spring Boot services (34m55s)
 - [x]  Lab 1b: DTO (10m37s)
 - [x]  Project objectives
-    - [x]  Employee Service
-    - [x]  DepartmentService
-    - [x]  Organization Service
-    - [x]  Notification Service
+    - [x]  Set up Spring Boot Services
+        - [x]  Domain
+        - [x]  Repository
+        - [x]  Service
+        - [x]  Controller
+    - [x]  Fix docker compose
 
 ### Chapter 2: Unit testing
 
 - [x]  Slides 17-20 (4)
 - [x]  Lab 2: Writing tests (17m52s)
 - [x]  Project objectives
-    - [x]  Employee Controller
-    - [x]  Department Controller
-    - [x]  Organization Controller
-    - [x]  Notification Controller
+    - [x]  Test Endpoints
+        - [x]  Check Status
+        - [x]  Check Content
+        - [x]  Check if relevant methods are used
 
 ### Chapter 3: Discovery Service
 
@@ -27,51 +28,19 @@
 - [x]  Lab 3: Discovery Service (23m03s)
 - [x]  Lab 4: Registration at Discovery Service [NO VIDEO]
 - [x]  Project objectives
-    - [x]  Employee Service
-    - [x]  Department Service
-    - [x]  Organization Service
-    - [x]  Notification Service
+    - [x]  Set up Discovery Service
+    - [x]  Register Services
 
 ### Chapter 4: Open Feign
 
 - [x]  Slides 30-36 (7)
 - [x]  Lab 5: Open Feign (13m17s)
 - [x]  Project objectives
-    - [x]  Set up OpenFeign in all services
-    - [x]  Add client(s) in all services
-    - [x]  Updat Service methods to use clients
-    - [x]  Adjust tests
+    - [x]  Set up Open Feign
+    - [x]  Add client(s) to services
+    - [x]  Update Services to use clients
+    - [x]  Update tests
     - [x]  Clean up properties in responses
-
-### Chapter 5: Config Service
-
-- [ ]  Slides 37-44 (8)
-- [ ]  Lab 6: Config Service (13m06s)
-- [ ]  Project objectives
-
-### Chapter 6: Gateway Service
-
-- [ ]  Slides 45-52 (11)
-- [ ]  Lab 7: Gateway Service (10m07s)
-- [ ]  Project objectives
-
-### Chapter 7: Logging
-
-- [ ]  Slides 53-58 (6)
-- [ ]  Lab 8: Logging  [NO VIDEO]
-- [ ]  Project objectives
-
-### Chapter 8: Messaging AMQP
-
-- [ ]  Slides 59-68 (10)
-- [ ]  Lab 9: AMQP Entities  [NO VIDEO]
-- [ ]  Project objectives
-
-### Chapter 9: Swagger API
-
-- [ ]  Slides 69-79 (11)
-- [ ]  Lab 10: API-SPEC with Gateway [NO VIDEO]
-- [ ]  Project objectives
 
 # Frontend
 ### Course introduction 
