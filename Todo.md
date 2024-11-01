@@ -42,6 +42,30 @@
     - [x]  Update tests
     - [x]  Clean up properties in responses
 
+### **Chapter 6: Gateway Service**
+
+- [ ]  Slides 46-52 (11)
+- [ ]  Lab 7: Gateway Service (10m07s)
+- [ ]  Project objectives
+
+### **Chapter 7: Logging**
+
+- [ ]  Slides 53-58 (6)
+- [ ]  Lab 8: Logging [NO VIDEO]
+- [ ]  Project objectives
+
+### **Chapter 8: Messaging AMQP**
+
+- [ ]  Slides 59-68 (10)
+- [ ]  Lab 9: AMQP Entities [NO VIDEO]
+- [ ]  Project objectives
+
+### Chapter 9: Swagger API
+
+- [ ]  Slides 69-79 (11)
+- [ ]  Lab 10: API-SPEC with Gateway [NO VIDEO]
+- [ ]  Project objectives
+
 # Frontend
 ### Course introduction 
 - [x] Slides (9)
