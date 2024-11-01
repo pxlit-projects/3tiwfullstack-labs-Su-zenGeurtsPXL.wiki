@@ -34,8 +34,6 @@
 
 ### Chapter 4: Open Feign
 
-### Chapter 4: Open Feign
-
 - [x]  Slides 30-36 (7)
 - [x]  Lab 5: Open Feign (13m17s)
 - [x]  Project objectives
