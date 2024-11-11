@@ -55,7 +55,7 @@
 
 - [x]  Slides 46-52 (11)
 - [x]  Lab 8: Gateway Service (10m07s)
-- [ ]  Project objectives
+- [x]  Project objectives
     - [x]  Set up Gateway
     - [x]  Add routes
     - [x]  Move "spring-boot-starter-web" dependency to all modules individually
