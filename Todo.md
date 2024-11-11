@@ -68,11 +68,13 @@
     - [x]  Set up log configurations
     - [ ]  Add loggers to all modules
 
-### **Chapter 8: Messaging AMQP**
+### **Chapter 8: Messaging service**
 
-- [ ]  Slides 59-68 (10)
-- [ ]  Lab 10: AMQP Entities [NO VIDEO]
+- [x]  Slides 59-68 (10)
+- [x]  Lab 10: Messaging Service [NO VIDEO]
 - [ ]  Project objectives
+    - [x]  Set up Spring AMQP
+    - [ ]  Add messaging to services
 
 ### Chapter 9: Swagger API
 
