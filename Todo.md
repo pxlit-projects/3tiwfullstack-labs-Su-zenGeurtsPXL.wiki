@@ -62,9 +62,11 @@
 
 ### **Chapter 7: Logging**
 
-- [ ]  Slides 53-58 (6)
-- [ ]  Lab 9: Logging [NO VIDEO]
+- [x]  Slides 53-58 (6)
+- [x]  Lab 9: Logging [NO VIDEO]
 - [ ]  Project objectives
+    - [x]  Set up log configurations
+    - [ ]  Add loggers to all modules
 
 ### **Chapter 8: Messaging AMQP**
 
