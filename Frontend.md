@@ -222,8 +222,9 @@ docker run -d -p 8080:80 --rm --name <container-id> customer-app
 ```
 
 # Chapter 10: Unit testing
-> Nog geen lesmateriaal
-
+```bash
+ng test --no-watch --code-coverage
+```
 
 # Chapter 11: Angular Material
 > Nog geen lesmateriaal
