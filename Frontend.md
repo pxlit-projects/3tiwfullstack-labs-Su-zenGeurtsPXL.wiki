@@ -227,4 +227,26 @@ ng test --no-watch --code-coverage
 ```
 
 # Chapter 11: Angular Material
-> Nog geen lesmateriaal
+- [Angular Material](https://material.angular.io/)
+
+```bash
+ng add @angular/material
+```
+
+```bash
+ng add @angular/cdk
+```
+- Voorbeelden
+    - Slider
+    - Form field
+    - Form error messages
+    - Sidenav
+    - Datatables
+        - Pagination
+        - Sorting
+        - Filters
+    - Dialogs & modals
+    - Snackbar
+
+- [Jest](https://jestjs.io/docs/getting-started)
+- [Jest in de slides](https://timdeschryver.dev/blog/integrate-jest-into-an-angular-application-and-library#adding-jest)
