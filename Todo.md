@@ -153,7 +153,8 @@
 - [x]  Lab 9: Deployment
 
 ### Chapter 10: Unit testing
-> Nog geen lesmateriaal
+- [x]  Slides (28)
+- [x]  Lab : Unit testing
 
 ### Chapter 11: Angular Material
-> Nog geen lesmateriaal
+- [ ]  Slides (34)
