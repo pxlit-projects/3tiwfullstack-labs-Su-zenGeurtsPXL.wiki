@@ -213,12 +213,12 @@
 ```bash
 ng build --configuration=production
 docker build -t customer-app .
-docker run -d -p 80:80 customer-app
+docker run -d -p 8080:80 customer-app
 ```
 
 ### Rebuild Docker
 ```bash
-docker run -d -p 80:80 --rm --name <container-id> angular-app
+docker run -d -p 8080:80 --rm --name <container-id> customer-app
 ```
 
 # Chapter 10: Unit testing
