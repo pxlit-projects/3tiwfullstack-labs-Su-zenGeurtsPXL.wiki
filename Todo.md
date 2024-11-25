@@ -157,4 +157,4 @@
 - [x]  Lab : Unit testing
 
 ### Chapter 11: Angular Material
-- [ ]  Slides (34)
+- [x]  Slides (34)
