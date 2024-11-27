@@ -74,7 +74,7 @@
 - [x]  Lab 10: Messaging Service [NO VIDEO]
 - [ ]  Project objectives
     - [x]  Set up Spring AMQP
-    - [ ]  Add messaging to services
+    - [x]  Implementation with services
 
 ### Chapter 9: Swagger API
 
